@@ -26,7 +26,7 @@ Furthermore,
 
 ## Installation
 
-Install gvim.
+Install gvim. On MacOS install with homebrew `brew install vim`, make sure it's the version being used with `which vim`.
 If you're using Linux or macOS, backup .vim, .vimrc and run install.sh.
 Needless to remind you that you can just copy whatever you want from basic.vim, text.vim or plugins.vim and paste it on your .vimrc.
 Must instal ack and ag (the_silver_searcher)

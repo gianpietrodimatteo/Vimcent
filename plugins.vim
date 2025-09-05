@@ -59,9 +59,13 @@ let g:lightline = {
 "------------------------------------------------------------------------------
 
 " Gruvbox contrast settings
-let g:gruvbox_contrast_dark = 'hard'
+" let g:gruvbox_contrast_dark = 'hard'
 
+" Setting desert first fixes the dark background issue
+colorscheme desert
 colorscheme gruvbox
+
+" colorscheme default
 
 "------------------------------------------------------------------------------
 " LazyList

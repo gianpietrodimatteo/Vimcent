@@ -9,15 +9,15 @@ let mapleader=" "
 " Terminal emulator settings
 "------------------------------------------------------------------------------
 
-set term=kitty " Required for usage with kitty terminal emulator
+" set term=kitty " Required for usage with kitty terminal emulator
 
 "------------------------------------------------------------------------------
 " Appearence
 "------------------------------------------------------------------------------
 
-set background=dark
+" set background=dark
 
-set termguicolors " Enable 24 bit RGB color
+" set termguicolors " Enable 24 bit RGB color
 
 set laststatus=2 " Always display the status line
 
@@ -27,7 +27,7 @@ set laststatus=2 " Always display the status line
 
 set nocompatible " Turns off compatibility with vi
 set mouse=a " Enables mouse support
-syntax enable " Enables syntax highlighting
+syntax on " Enables syntax highlighting
 set encoding=utf-8 " Sets encoding shown in terminal
 set fileencodings=utf-8 " Sets encoding of written files
 set splitright splitbelow " Orientation of splitting windows
@@ -60,7 +60,7 @@ set wildmode=longest,list,full " Adjustments on completion selection
 set backspace=indent,eol,start
 
 " Use systems cut, copy and paste registers
-set clipboard=unnamedplus
+set clipboard=unnamed
 
 set wildmenu " Turn on wild menu
 " Wildmenu will ignore files with these extensions:
